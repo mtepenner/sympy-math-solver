@@ -9,7 +9,6 @@ SymPy Math Solver is a lightweight, interactive command-line Python application 
 - [Installation](#installation)
 - [Usage](#usage)
 - [Contributing](#contributing)
-- [License](#license)
 
 ## Features 🚀
 * **Expression Parsing:** Converts standard string inputs (e.g., `x**2 + 5*x + 6`) into readable SymPy mathematical expressions.
